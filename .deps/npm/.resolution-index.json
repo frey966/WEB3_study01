@@ -18,7 +18,7 @@
   "study01/Lesson2/HelloWorld.sol": {
     "__sources__": {
       "study01/Lesson2/HelloWorld.sol": {
-        "content": "pragma solidity 0.8.34;\r\ncontract HelloWorld {\r\n    function sayHelloWorld() public pure returns (string memory) {\r\n        return \"Hello World\";\r\n    }\r\n}",
+        "content": "pragma solidity ^0.8.34;\r\ncontract HelloWorld {\r\n    function sayHelloWorld() public pure returns (string memory) {\r\n        return \"Hello World\";\r\n    }\r\n}",
         "file": "study01/Lesson2/HelloWorld.sol"
       }
     }
@@ -26,7 +26,7 @@
   "study01/Lesson2/Greet1.sol": {
     "__sources__": {
       "study01/Lesson2/Greet1.sol": {
-        "content": "pragma solidity 0.8.34;\r\ncontract greet1{\r\n    string greeting=\"Hello World test\";\r\n    function greet() public view returns (string memory){\r\n      return greeting;\r\n    }\r\n}",
+        "content": "pragma solidity ^0.8.34;\r\ncontract greet1{\r\n    string greeting=\"Hello World test\";\r\n    function greet() public view returns (string memory){\r\n      return greeting;\r\n    }\r\n}",
         "file": "study01/Lesson2/Greet1.sol"
       }
     }
