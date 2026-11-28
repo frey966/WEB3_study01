@@ -1,0 +1,58 @@
+{
+	"compiler": {
+		"version": "0.8.34+commit.80d5c536"
+	},
+	"language": "Solidity",
+	"output": {
+		"abi": [
+			{
+				"inputs": [],
+				"name": "greet",
+				"outputs": [
+					{
+						"internalType": "string",
+						"name": "",
+						"type": "string"
+					}
+				],
+				"stateMutability": "view",
+				"type": "function"
+			}
+		],
+		"devdoc": {
+			"kind": "dev",
+			"methods": {},
+			"version": 1
+		},
+		"userdoc": {
+			"kind": "user",
+			"methods": {},
+			"version": 1
+		}
+	},
+	"settings": {
+		"compilationTarget": {
+			"study01/Lesson2/Greet1.sol": "greet1"
+		},
+		"evmVersion": "osaka",
+		"libraries": {},
+		"metadata": {
+			"bytecodeHash": "ipfs"
+		},
+		"optimizer": {
+			"enabled": false,
+			"runs": 200
+		},
+		"remappings": []
+	},
+	"sources": {
+		"study01/Lesson2/Greet1.sol": {
+			"keccak256": "0x70248460987b77b262fd944c118b13a2b786ca9b0491e5fe04d0ecd48f267392",
+			"urls": [
+				"bzz-raw://8050c1ec2d39988b196cb17e17263a589b9b061c7056e9e16aabbcd0c68f6a20",
+				"dweb:/ipfs/QmZqGGqQYWUQLUFtQuh1nz4CFusehqSX8JdGBnVwUrxM5C"
+			]
+		}
+	},
+	"version": 1
+}
